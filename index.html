@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رويال لاونج | Royal Lounge - الفخامة في كل تفصيلة</title>
+    <!-- خطوط عربية فاخرة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- شريط التنقل العلوي -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-crown logo-icon"></i>
+                <div class="logo-text">
+                    <span class="gold-text">رويال</span> لاونج
+                    <small>FINE DINING & GRILL</small>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#featured">الأكثر طلباً</a></li>
+                <li><a href="#menu">المنيو الكامل</a></li>
+                <li><a href="#chefs">طُهاتنا</a></li>
+                <li><a href="#gallery">معرض الصور</a></li>
+                <li><a href="#reviews">آراء العملاء</a></li>
+                <li><a href="#reservation">حجز طاولة</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="openCartBtn" aria-label="فتح السلة">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-label">السلة</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- الواجهة الرئيسية (Hero Section) -->
+    <header id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-star"></i> تجربة تذوق فاخرة 5 نجوم
+            </div>
+            <h1>
+                حيث تتحول كل وجبة إلى <br>
+                <span class="gold-gradient-text">تحفة فنية لا تُنسى</span>
+            </h1>
+            <p class="hero-subtitle">
+                أكثر من 28 طبقاً فاخراً من المشويات الملكية، الستيك المشوي على الفحم، المقبلات العالمية، والحلويات البلجيكية — محضرة طازجة يومياً بأيدي أمهر الطهاة.
+            </p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-gold btn-lg">
+                    <i class="fa-solid fa-utensils"></i> استكشف المنيو الكامل
+                </a>
+                <a href="#reservation" class="btn btn-glass btn-lg">
+                    <i class="fa-regular fa-calendar-check"></i> احجز طاولتك الآن
+                </a>
+            </div>
+            <div class="hero-info-strip">
+                <div class="info-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>يومياً: 12 ظهراً – 1 صباحاً</span>
+                </div>
+                <div class="info-divider"></div>
+                <div class="info-item">
+                    <i class="fa-solid fa-motorcycle"></i>
+                    <span>توصيل سريع خلال 35 دقيقة</span>
+                </div>
+                <div class="info-divider"></div>
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>شارع الإرسال – رام الله</span>
+                </div>
+            </div>
+        </div>
+        <a href="#featured" class="scroll-down" aria-label="انزل للأسفل">
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </header>
+
+    <!-- شريط المميزات السريعة -->
+    <section class="features-strip">
+        <div class="container features-grid">
+            <div class="feature-box">
+                <div class="feature-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                <div>
+                    <h4>شوي على الفحم الطبيعي</h4>
+                    <p>نكهة مدخنة أصيلة ولحوم أنجوس طازجة 100%</p>
+                </div>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+                <div>
+                    <h4>مكونات طازجة يومياً</h4>
+                    <p>نختار أجود الخضروات والأعشاب من المزارع المحلية</p>
+                </div>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                <div>
+                    <h4>طهاة بخبرة عالمية</h4>
+                    <p>وصفات مبتكرة تجمع بين الأصالة والفخامة الأوروبية</p>
+                </div>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div>
+                    <h4>طلب فوري عبر واتساب</h4>
+                    <p>أرسل طلبك بضغطة زر وتواصل مباشر مع المطعم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأطباق الأكثر طلباً -->
+    <section id="featured" class="section featured-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title"><i class="fa-solid fa-sparkles"></i> اختيارات الشيف المميزة</span>
+                <h2>الأطباق <span class="gold-text">الأكثر طلباً</span></h2>
+                <p class="section-desc">الأطباق التي يعشقها زوارنا ويعودون من أجلها مراراً وتكراراً</p>
+            </div>
+            <div class="featured-grid" id="featuredGrid"></div>
+        </div>
+    </section>
+
+    <!-- قسم المنيو الكامل (مع بحث وفلترة) -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title"><i class="fa-solid fa-book-open"></i> قائمة طعام شاملة</span>
+                <h2>المنيو <span class="gold-text">الفاخر</span></h2>
+                <p class="section-desc">اختر من بين 28 صنفاً متنوعاً يناسب جميع الأذواق — الأسعار بالشيكل (₪)</p>
+            </div>
+
+            <!-- شريط البحث والفلترة -->
+            <div class="menu-controls">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="menuSearch" placeholder="ابحث عن طبق معين (مثال: ستيك، باستا، موهيتو)...">
+                    <button id="clearSearch" class="clear-search" aria-label="مسح البحث"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+
+                <div class="filter-buttons" id="filterButtons">
+                    <button class="filter-btn active" data-category="all">
+                        <i class="fa-solid fa-border-all"></i> الكل <span class="cat-count" id="count-all">0</span>
+                    </button>
+                    <button class="filter-btn" data-category="starters">
+                        <i class="fa-solid fa-bowl-food"></i> المقبلات <span class="cat-count" id="count-starters">0</span>
+                    </button>
+                    <button class="filter-btn" data-category="salads">
+                        <i class="fa-solid fa-seedling"></i> السلطات <span class="cat-count" id="count-salads">0</span>
+                    </button>
+                    <button class="filter-btn" data-category="grills">
+                        <i class="fa-solid fa-fire"></i> المشويات والستيك <span class="cat-count" id="count-grills">0</span>
+                    </button>
+                    <button class="filter-btn" data-category="mains">
+                        <i class="fa-solid fa-plate-wheat"></i> الأطباق الرئيسية <span class="cat-count" id="count-mains">0</span>
+                    </button>
+                    <button class="filter-btn" data-category="pasta">
+                        <i class="fa-solid fa-utensils"></i> الباستا والبيتزا <span class="cat-count" id="count-pasta">0</span>
+                    </button>
+                    <button class="filter-btn" data-category="burgers">
+                        <i class="fa-solid fa-burger"></i> البرجر الفاخر <span class="cat-count" id="count-burgers">0</span>
+                    </button>
+                    <button class="filter-btn" data-category="desserts">
+                        <i class="fa-solid fa-cake-candles"></i> الحلويات <span class="cat-count" id="count-desserts">0</span>
+                    </button>
+                    <button class="filter-btn" data-category="drinks">
+                        <i class="fa-solid fa-martini-glass-citrus"></i> المشروبات <span class="cat-count" id="count-drinks">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- شبكة عرض الأطباق -->
+            <div class="menu-grid" id="menuGrid"></div>
+            <div class="no-results" id="noResults" style="display: none;">
+                <i class="fa-solid fa-plate-wheat"></i>
+                <h3>لم نجد طبقاً بهذا الاسم</h3>
+                <p>جرب البحث بكلمة أخرى أو تصفح الأقسام المتاحة أعلاه.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- بانر العرض الخاص -->
+    <section class="offer-banner">
+        <div class="container offer-content">
+            <div class="offer-text">
+                <span class="badge-gold">عرض نهاية الأسبوع</span>
+                <h2>صينية <span class="gold-text">رويال الملكية</span> للعائلة</h2>
+                <p>تشكيلة فاخرة من الكباب، ريش الغنم، الشيش طاووق، ستيك الأنجوس، مقبلات باردة وساخنة، خبز طازج و4 مشروبات منعشة — تكفي 4 إلى 5 أشخاص.</p>
+                <div class="offer-price">
+                    <span class="old-price">340 ₪</span>
+                    <span class="new-price">249 ₪</span>
+                </div>
+            </div>
+            <div class="offer-action">
+                <button class="btn btn-gold btn-lg" onclick="addOfferToCart()">
+                    <i class="fa-solid fa-bag-shopping"></i> أضف العرض للسلة
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الطهاة -->
+    <section id="chefs" class="section chefs-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title"><i class="fa-solid fa-hat-chef"></i> خبراء المذاق</span>
+                <h2>تعرّف على <span class="gold-text">طُهاتنا</span></h2>
+            </div>
+            <div class="chefs-grid">
+                <div class="chef-card">
+                    <div class="chef-img">
+                        <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=600&q=80" alt="الشيف التنفيذي">
+                    </div>
+                    <div class="chef-info">
+                        <h3>الشيف طارق المنصور</h3>
+                        <span>الشيف التنفيذي – خبير الستيك والمشويات</span>
+                        <p>خبرة تتجاوز 14 عاماً في أرقى المطاعم الأوروبية والعربية.</p>
+                    </div>
+                </div>
+                <div class="chef-card">
+                    <div class="chef-img">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=600&q=80" alt="شيف المطبخ الإيطالي">
+                    </div>
+                    <div class="chef-info">
+                        <h3>الشيف كريم حداد</h3>
+                        <span>رئيس قسم الباستا والمأكولات الإيطالية</span>
+                        <p>متخصص في العجائن الطازجة والصوصات الإيطالية الأصلية.</p>
+                    </div>
+                </div>
+                <div class="chef-card">
+                    <div class="chef-img">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=600&q=80" alt="شيف الحلويات">
+                    </div>
+                    <div class="chef-info">
+                        <h3>الشيف سارة الخطيب</h3>
+                        <span>خبيرة الحلويات والشوكولاتة البلجيكية</span>
+                        <p>تمزج بين الكلاسيكية الفرنسية واللمسات العصرية الجريئة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title"><i class="fa-solid fa-camera"></i> لحظات من رويال لاونج</span>
+                <h2>معرض <span class="gold-text">الصور</span></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item wide">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="أجواء المطعم الداخلية">
+                    <div class="gallery-overlay"><span>الصالة الرئيسية الفاخرة</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="ستيك مشوي">
+                    <div class="gallery-overlay"><span>ستيك أنجوس على الفحم</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="مشروبات فاخرة">
+                    <div class="gallery-overlay"><span>موهيتو ومشروبات منعشة</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="بيتزا على الحطب">
+                    <div class="gallery-overlay"><span>بيتزا إيطالية على الحطب</span></div>
+                </div>
+                <div class="gallery-item wide">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=900&q=80" alt="تجهيز الطاولات">
+                    <div class="gallery-overlay"><span>جلسات عائلية ورومانسية</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- آراء العملاء -->
+    <section id="reviews" class="section reviews-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title"><i class="fa-solid fa-heart"></i> ثقة زوارنا</span>
+                <h2>آراء <span class="gold-text">العملاء</span></h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"تجربة لا توصف! ستيك الريب آي كان طرياً جداً والتتبيلة مثالية، والأجواء في المطعم قمة في الرقي والهدوء. بالتأكيد ليس آخر زيارة."</p>
+                    <div class="reviewer">
+                        <div class="avatar">م</div>
+                        <div>
+                            <h4>محمد العبدالله</h4>
+                            <span>زائر دائم</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"الخدمة سريعة جداً والتقديم مثل مطاعم 5 نجوم. كيكة اللافا والموهيتو الباشن فروت إدمان حقيقي! أنصح الجميع بتجربة صينية رويال."</p>
+                    <div class="reviewer">
+                        <div class="avatar">ر</div>
+                        <div>
+                            <h4>رنا خليل</h4>
+                            <span>تقييم Google 5.0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p>"احتفلنا بعيد زواجنا هنا، وكان كل شيء مرتب على أعلى مستوى. الحجز عبر الموقع سهل جداً والاستقبال راقي."</p>
+                    <div class="reviewer">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <h4>أحمد وسلام</h4>
+                            <span>حجز طاولة خاصة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم حجز الطاولة -->
+    <section id="reservation" class="section reservation-section">
+        <div class="container">
+            <div class="reservation-wrapper">
+                <div class="reservation-info">
+                    <span class="sub-title">احجز مكانك</span>
+                    <h2>اجعل مناسبتك <span class="gold-text">أكثر تميزاً</span></h2>
+                    <p>نرحب بحجوزات العائلات، اللقاءات الخاصة، وأعياد الميلاد. يمكنك تأكيد حجزك الآن وسيتواصل معك فريقنا فوراً.</p>
+                    <ul class="contact-list">
+                        <li><i class="fa-solid fa-phone"></i> <span>059-000-0000</span></li>
+                        <li><i class="fa-solid fa-envelope"></i> <span>hello@royallounge.ps</span></li>
+                        <li><i class="fa-solid fa-location-dot"></i> <span>شارع الإرسال، برج النخبة، الطابق 3</span></li>
+                        <li><i class="fa-regular fa-clock"></i> <span>يومياً: 12:00 ظهراً – 1:00 بعد منتصف الليل</span></li>
+                    </ul>
+                </div>
+                <form id="reservationForm" class="reservation-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>الاسم الكامل</label>
+                            <input type="text" id="resName" placeholder="أدخل اسمك" required>
+                        </div>
+                        <div class="form-group">
+                            <label>رقم الجوال / واتساب</label>
+                            <input type="tel" id="resPhone" placeholder="059xxxxxxx" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>عدد الأشخاص</label>
+                            <input type="number" id="resGuests" min="1" max="30" placeholder="مثال: 4" required>
+                        </div>
+                         <div class="form-group">
+                        <label>التاريخ</label>
+                        <input type="date" id="resDate" dir="ltr" required>
+                        </div>
+                        <div class="form-group">
+    <label>الوقت</label>
+    <select id="resTime" required>
+        <option value="" selected disabled>اختر الوقت المناسب</option>
+        <option value="13:00">01:00 ظهراً</option>
+        <option value="15:00">03:00 عصراً</option>
+        <option value="18:00">06:00 مساءً</option>
+        <option value="20:00">08:00 مساءً</option>
+        <option value="21:30">09:30 مساءً</option>
+        <option value="23:00">11:00 مساءً</option>
+    </select>
+</div>
+                    </div>
+                    <div class="form-group">
+                        <label>ملاحظات خاصة (اختياري)</label>
+                        <textarea id="resNotes" rows="3" placeholder="مثال: طاولة بجانب النافذة، احتفال بعيد ميلاد..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-block btn-lg">
+                        <i class="fa-solid fa-check-circle"></i> تأكيد الحجز الآن
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <i class="fa-solid fa-crown logo-icon"></i>
+                        <div class="logo-text">
+                            <span class="gold-text">رويال</span> لاونج
+                            <small>FINE DINING & GRILL</small>
+                        </div>
+                    </a>
+                    <p>تجربة طعام فاخرة تجمع بين سحر الأجواء الراقية، جودة المكونات الطازجة، وحرفية الطهاة.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#menu">المنيو الكامل</a></li>
+                        <li><a href="#chefs">طُهاتنا</a></li>
+                        <li><a href="#reservation">حجز طاولة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>تابعنا على</h4>
+                    <div class="socials">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 جميع الحقوق محفوظة لمطعم رويال لاونج | Royal Lounge</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر واتساب عائم -->
+    <a href="https://wa.me/970590000000" target="_blank" class="floating-wa" aria-label="تواصل عبر واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- نافذة تفاصيل الطبق (Modal) -->
+    <div class="modal-overlay" id="dishModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- سلة الطلبات الجانبية -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-bag-shopping gold-text"></i> سلة طلباتك</h3>
+            <button class="close-cart" id="closeCartBtn" aria-label="إغلاق السلة"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-msg">سلتك فارغة حالياً.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-summary-line">
+                <span>المجموع الفرعي:</span>
+                <span id="cartSubtotal">0 ₪</span>
+            </div>
+            <div class="cart-summary-line">
+                <span>رسوم التوصيل:</span>
+                <span id="cartDelivery">0 ₪</span>
+            </div>
+            <div class="cart-total">
+                <span>الإجمالي النهائي:</span>
+                <strong id="cartTotal">0 ₪</strong>
+            </div>
+            <button class="btn btn-gold btn-block" id="whatsappOrderBtn">
+                <i class="fa-brands fa-whatsapp"></i> إرسال الطلب عبر واتساب
+            </button>
+            <button class="btn btn-outline-danger btn-block" id="clearCartBtn" style="margin-top: 10px;">
+                <i class="fa-regular fa-trash-can"></i> إفراغ السلة
+            </button>
+        </div>
+    </aside>
+
+    <!-- إشعار منبثق (Toast) -->
+    <div class="toast" id="toast"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
