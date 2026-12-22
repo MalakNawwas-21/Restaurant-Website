@@ -16,8 +16,4 @@
 - JavaScript (Vanilla JS)
 - Font Awesome & Google Fonts (Cairo, Tajawal)
 
-## التعديل وإدارة الأصناف والصور (بدون VS Code)
-1. **إضافة أو تعديل الأصناف:** افتحي `script.js` من GitHub وعدّلي مصفوفة `menuItems` ثم اضغطي **Commit changes**.
-2. **إضافة الصور:** ارفعي صور الأطباق داخل مجلد `images/` في المستودع، ثم حدّثي حقل `image` في `script.js` إلى `./images/dish-name.jpg`.
-3. **تحديث رقم الواتساب:** غيّري رقم الهاتف في `script.js` (داخل إرسال الطلب) وفي `index.html` (زر الواتساب العائم).
-4. **النشر:** فعّلي **GitHub Pages** من **Settings → Pages** على الفرع `main`.
+  
